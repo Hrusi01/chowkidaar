@@ -1,3 +1,6 @@
+import utils.http_session
+import utils.transport
+import utils.session
 import discord
 from discord.ext import commands
 from config import DISCORD_TOKEN, WATCHED_CHANNEL_ID
